@@ -24,18 +24,18 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px;
 
 /* Opening sentence with live pictures between the words */
 .hero { display: flex; flex-direction: column; justify-content: space-between; gap: 3rem; min-height: calc(100vh - 4.3rem); min-height: calc(100svh - 4.3rem); padding: clamp(2.5rem, 9vh, 6rem) var(--side) clamp(1.75rem, 5vh, 3rem); }
-h1 { max-width: 17em; font-size: clamp(2.5rem, 7.1vw, 7rem); line-height: 1.1; font-weight: 700; letter-spacing: -.04em; }
+h1 { max-width: 17em; text-wrap: balance; font-size: clamp(2.5rem, 7.1vw, 7rem); line-height: 1.1; font-weight: 700; letter-spacing: -.04em; }
 .live { position: relative; display: inline-block; width: 1.75em; height: .8em; margin-inline: .04em; border-radius: .4em; vertical-align: -.07em; overflow: hidden; animation: open .9s cubic-bezier(.2, .9, .25, 1) backwards; }
 .live-site { background: var(--blue); }
-.live-shop { background: none; animation-delay: .18s; }
-.live-size { background: var(--tint); animation-delay: .36s; }
+.live-size { background: var(--tint); animation-delay: .18s; }
+.live-chat { background: #ff7a45; animation-delay: .36s; }
 @keyframes open { from { width: 0; margin-inline: 0; } }
 .live .bot { position: absolute; left: 50%; bottom: -.1em; height: .74em; transform: translateX(-50%); }
-.live-shop i { position: absolute; inset: 0; display: grid; place-items: center; background: #17382c; color: #f3c566; animation: shop 9s cubic-bezier(.7, 0, .2, 1) infinite; }
-.live-shop i:nth-child(2) { background: #ffd9d6; color: #c2274b; animation-delay: -6s; }
-.live-shop i:nth-child(3) { background: #f0c53a; color: #1d1d1b; animation-delay: -3s; }
-.live-shop svg { width: .56em; height: .56em; }
-@keyframes shop { 0%, 27% { transform: none; z-index: 1; } 33.300%, 60% { transform: translateY(-101%); z-index: 1; } 60.100%, 93% { transform: translateY(101%); z-index: 2; } 100% { transform: none; z-index: 2; } }
+.live-chat::before { content: ""; position: absolute; top: .13em; left: 50%; width: .98em; height: .48em; margin-left: -.49em; border-radius: .2em .2em .2em .05em; background: #fff; }
+.live-chat i { position: absolute; top: .31em; left: 50%; width: .12em; height: .12em; margin-left: -.06em; border-radius: 50%; background: #ff7a45; animation: typing 1.500s ease-in-out infinite; }
+.live-chat i:nth-child(1) { margin-left: -.28em; animation-delay: -.3s; }
+.live-chat i:nth-child(3) { margin-left: .16em; animation-delay: .3s; }
+@keyframes typing { 0%, 55%, 100% { transform: none; } 28% { transform: translateY(-.1em); } }
 .live-size i { position: absolute; top: .13em; bottom: .13em; left: 50%; width: 1.25em; transform: translateX(-50%); display: flex; flex-wrap: wrap; align-content: start; gap: .05em; padding: .07em; border-radius: .09em; background: #fff; overflow: hidden; animation: resize 6s cubic-bezier(.6, 0, .2, 1) infinite; }
 .live-size b { height: .11em; flex: 1 0 .28em; border-radius: .03em; background: #b9bff7; }
 .live-size b:first-child { height: .19em; flex-basis: 100%; background: var(--blue); }
@@ -66,11 +66,6 @@ h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.25; }
 .logo img { display: block; }
 
 #references { padding-top: clamp(4.5rem, 9vw, 8rem); }
-.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem clamp(1.25rem, 2.5vw, 2.25rem); margin: 0; padding: 0; list-style: none; counter-reset: step; }
-.steps li { counter-increment: step; }
-.steps li::before { content: counter(step); display: block; margin-bottom: .5rem; color: var(--blue); font-size: 2.1rem; font-weight: 700; line-height: 1; }
-.steps p { margin-top: .25rem; color: var(--soft); line-height: 1.45; }
-.sprite { position: absolute; }
 
 .quotes { columns: 3 17rem; column-gap: clamp(2rem, 4vw, 3.5rem); }
 .quotes figure { break-inside: avoid; padding-bottom: 2.1rem; }
@@ -98,10 +93,8 @@ h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.25; }
   .hero { min-height: 0; padding-block: 2.5rem 1.5rem; }
   h1 { font-size: clamp(2.35rem, 11.2vw, 5rem); }
   .split { grid-template-columns: 1fr; }
-  .steps { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .live-shop i:nth-child(n + 2) { display: none; }
 }

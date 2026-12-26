@@ -24,7 +24,6 @@ const language = (() => {
   const marker = document.querySelector('.nav-marker');
   const links = [...box.querySelectorAll('a')];
   const sections = links.map((a) => document.querySelector(a.hash));
-  const contact = document.getElementById('contact');
   let current = null;
 
   function place(link) {
@@ -36,10 +35,10 @@ const language = (() => {
   }
 
   function update() {
-    const line = innerHeight * 0.4;
+    const line = innerHeight * 0.3;
     let found = null;
     if (scrollY > 40) sections.forEach((s, i) => { if (s.getBoundingClientRect().top < line) found = links[i]; });
-    if (contact.getBoundingClientRect().top < line) found = null;
+    if (innerHeight + scrollY > document.documentElement.scrollHeight - 80) found = links.at(-1);
     if (found === current) return;
     if (current) current.removeAttribute('aria-current');
     if (found) found.setAttribute('aria-current', 'true');
@@ -53,6 +52,22 @@ const language = (() => {
   addEventListener('resize', () => { update(); place(current); });
   addEventListener('languagechange-page', () => { update(); place(current); });
   update();
+})();
+
+// Bots: the eyes follow the pointer, and the one in the contact panel pops up when you get there.
+(() => {
+  const bots = [...document.querySelectorAll(".bot")];
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!still) addEventListener("pointermove", (e) => {
+    for (const bot of bots) {
+      const box = bot.getBoundingClientRect();
+      const x = e.clientX - box.left - box.width / 2, y = e.clientY - box.top - box.height / 2;
+      const far = Math.hypot(x, y) || 1, reach = Math.min(1, far / 160);
+      bot.querySelector(".eyes").style.transform = `translate(${x / far * 6 * reach}px, ${y / far * 5 * reach}px)`;
+    }
+  }, { passive: true });
+  const big = document.querySelector(".contact .bot");
+  new IntersectionObserver(([entry]) => big.classList.toggle("up", entry.isIntersecting), { threshold: 0.6 }).observe(document.querySelector(".contact .actions"));
 })();
 
 language.start();

@@ -19,39 +19,43 @@
   <nav class="nav" aria-label="Main">
     <a class="nav-name" href="#top">Marek</a>
     <div class="nav-links">
-      <span class="nav-marker" aria-hidden="true"></span>
       <a href="#projects" data-cs="Projekty">Projects</a>
+      <a href="#portfolio">Portfolio</a>
       <a href="#skills" data-cs="Dovednosti">Skills</a>
       <a href="#references" data-cs="Reference">References</a>
+      <a href="#contact" data-cs="Kontakt">Contact</a>
+      <span class="nav-marker" aria-hidden="true"></span>
     </div>
-    <a class="nav-contact" href="#contact" data-cs="Kontakt">Contact</a>
     <div class="lang" role="group" aria-label="Language / Jazyk">
       <button type="button" data-lang="cs" lang="cs" aria-label="Čeština">CZ</button>
       <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
     </div>
   </nav>
 
-  <header class="hero wrap">
-    <div>
-      <h1 data-cs="Stavím boty a rozhraní a vedu týmy kolem nich.">I build bots and interfaces, and lead the teams around them.</h1>
-      <p data-cs="Jsem Marek, na internetu Eda. Vývojář a manažer z Prahy.">I'm Marek, known online as Eda. Developer and manager from Prague.</p>
-    </div>
-    <div class="chat" role="group" data-label-cs="Ukázka bota: vyber příkaz" aria-label="Bot demo: choose a command">
-      <div class="chat-log" id="chat-log"></div>
-      <div class="chat-input" aria-hidden="true"><span id="chat-typed"></span><i></i></div>
-      <div class="chat-commands">
-        <button type="button" data-command="projects" data-cs="/projekty">/projects</button>
-        <button type="button" data-command="skills" data-cs="/dovednosti">/skills</button>
-        <button type="button" data-command="contact" data-cs="/kontakt">/contact</button>
-      </div>
+  <header class="hero">
+    <h1>
+      <span data-cs="Jsem Marek. Stavím">I'm Marek. I build</span>
+      <span class="live live-bot" aria-hidden="true"><svg class="bot" viewBox="0 0 60 48"><path d="M30 3v9" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="4" y="10" width="52" height="35" rx="12" fill="#fff"/><g class="eyes" fill="#2f3ce6"><rect x="17" y="21" width="8" height="12" rx="4"/><rect x="35" y="21" width="8" height="12" rx="4"/></g></svg></span>
+      <span data-cs="boty, pracuju na">bots, work on</span>
+      <span class="live live-mako" aria-hidden="true"><img src="images/mako.svg" alt=""><i></i><i></i><i></i></span>
+      <span data-cs="Minecraft klientech a vedu">Minecraft clients and lead</span>
+      <span class="live live-team" aria-hidden="true"><img src="images/people/jan1k.jpg" alt=""><img src="images/people/esme.jpg" alt=""><img src="images/people/chumb3x.jpg" alt=""><img src="images/people/blastingg.jpg" alt=""></span>
+      <span data-cs="týmy.">teams.</span>
+    </h1>
+    <div class="hero-foot">
+      <p data-cs="Na internetu mě znají jako Edu. Jsem z Prahy a beru práci i zakázky.">Online I go by Eda. I'm based in Prague and open to jobs and commissions.</p>
+      <p class="links"><a href="#projects" data-cs="Podívat se na projekty">See my projects</a> <a href="#contact" data-cs="Napsat mi">Get in touch</a></p>
     </div>
   </header>
 
-  <main class="wrap">
-    <section id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title" data-cs="Projekty">Projects</h2>
-      <!-- To add a project, copy one <li> and put its logo in images/. The list adjusts by itself. -->
-      <ul class="projects">
+  <main>
+    <section class="split" id="projects" aria-labelledby="projects-title">
+      <div>
+        <h2 id="projects-title" data-cs="Projekty">Projects</h2>
+        <p data-cs="Na čem teď pracuju s ostatními.">What I work on with other people right now.</p>
+      </div>
+      <!-- To add a project, copy one <li> and put its logo in images/. -->
+      <ul class="items">
         <li>
           <span class="logo mako"><img src="images/mako.svg" alt="" width="40" height="26"></span>
           <div>
@@ -68,27 +72,37 @@
             <p class="links"><a href="https://fuzzlabs.in" data-cs="Web">Website</a></p>
           </div>
         </li>
+      </ul>
+    </section>
+
+    <section class="split" id="portfolio" aria-labelledby="portfolio-title">
+      <div>
+        <h2 id="portfolio-title">Portfolio</h2>
+        <p data-cs="Co jsem postavil sám.">Things I built myself.</p>
+      </div>
+      <!-- To add a finished piece of work, copy one <li>. -->
+      <ul class="items">
         <li>
           <span class="logo"><img src="images/sniffer-studio.png" alt="" width="56" height="56"></span>
           <div>
             <h3 data-cs="Bot pro Sniffer Studio">Sniffer Studio bot</h3>
-            <p data-cs="Discord bot na míru, kterého jsem postavil na zakázku pro studio vyvíjející Minecraft pluginy.">A custom Discord bot I built on commission for a studio that makes Minecraft plugins.</p>
+            <p data-cs="Discord bot na míru, na zakázku pro studio, které vyvíjí Minecraft pluginy.">A custom Discord bot, made on commission for a studio that makes Minecraft plugins.</p>
           </div>
         </li>
         <li>
           <span class="logo"><img src="favicon.svg" alt="" width="56" height="56"></span>
           <div>
-            <h3 data-cs="Tohle portfolio">This portfolio</h3>
-            <p data-cs="Web v čistém HTML, CSS a JavaScriptu. Bot nahoře odpovídá na příkazy.">A site in plain HTML, CSS and JavaScript. The bot at the top answers commands.</p>
+            <h3 data-cs="Tenhle web">This website</h3>
+            <p data-cs="Čisté HTML, CSS a JavaScript, česky i anglicky. Boti na něm sledují kurzor.">Plain HTML, CSS and JavaScript, in Czech and English. Its bots watch your cursor.</p>
             <p class="links"><a href="https://github.com/edaontop/marek-portfolio" data-cs="Zdrojový kód">Source code</a></p>
           </div>
         </li>
       </ul>
     </section>
 
-    <section aria-labelledby="exp-title">
+    <section class="split" aria-labelledby="exp-title">
       <h2 id="exp-title" data-cs="Zkušenosti">Experience</h2>
-      <ul class="projects">
+      <ul class="items">
         <li>
           <span class="logo"><img src="images/dawn.png" alt="" width="56" height="56"></span>
           <div>
@@ -101,21 +115,29 @@
     </section>
 
     <section id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title" data-cs="Co umím">What I can do</h2>
+      <h2 id="skills-title" class="big" data-cs="Půlka vývojář, půlka manažer.">Half developer, half manager.</h2>
       <div class="skills">
         <div>
           <h3 data-cs="Vývoj">Development</h3>
-          <p data-cs="Discord boti na míru, rozhraní aplikací a webů v HTML, CSS a JavaScriptu a funkce do desktopových aplikací v Rustu. Jsem zvyklý pracovat s Gitem ve sdíleném kódu.">Custom Discord bots, app and web interfaces in HTML, CSS and JavaScript, and features in Rust desktop apps. I'm used to working in a shared codebase with Git.</p>
+          <dl>
+            <div><dt data-cs="Discord boti">Discord bots</dt><dd data-cs="Na míru podle toho, co server potřebuje.">Custom made for what your server needs.</dd></div>
+            <div><dt data-cs="Weby a rozhraní">Websites and interfaces</dt><dd data-cs="HTML, CSS a JavaScript, od návrhu po hotovou stránku.">HTML, CSS and JavaScript, from layout to finished page.</dd></div>
+            <div><dt data-cs="Desktopové aplikace">Desktop apps</dt><dd data-cs="Funkce v Rustu, třeba seznam serverů v launcheru Mako.">Features in Rust, like the server list in Mako's launcher.</dd></div>
+          </dl>
         </div>
         <div>
           <h3 data-cs="Management">Management</h3>
-          <p data-cs="Nábor a zaučení, mentoring, plánování projektů a zákaznická podpora. Týmy a komunity vedu od roku 2022.">Hiring and onboarding, mentoring, project planning and customer support. I have been running teams and communities since 2022.</p>
+          <dl>
+            <div><dt data-cs="Lidi">People</dt><dd data-cs="Nábor, zaučení a mentoring. Týmy vedu od roku 2022.">Hiring, onboarding and mentoring. I have led teams since 2022.</dd></div>
+            <div><dt data-cs="Projekty">Projects</dt><dd data-cs="Plánování, rozdělení práce a provoz.">Planning, splitting up the work and operations.</dd></div>
+            <div><dt data-cs="Podpora">Support</dt><dd data-cs="Zákaznická podpora, tickety a moderování komunit.">Customer support, tickets and community moderation.</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
     <section id="references" aria-labelledby="ref-title">
-      <h2 id="ref-title" data-cs="Co o mně říkají">What people say</h2>
+      <h2 id="ref-title" class="big" data-cs="Co o mně říkají">What people say</h2>
       <div class="quotes">
         <figure><blockquote lang="en">“Eda has been a dedicated Staff Member during his time at Dawn/Feather. Never caused any issues, was a great part of the team.”</blockquote><figcaption><img src="images/people/blastingg.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Blastingg</b><span data-cs="Tým Dawn (Feather) Client">Dawn (Feather) Client staff</span></span></figcaption></figure>
         <figure><blockquote lang="en">“I had great experience with Eda when he worked on a custom Discord bot for Sniffer Studio. Commission went smooth from start to finish. Would order again any time”</blockquote><figcaption><img src="images/people/jan1k.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Jan1k</b><span data-cs="Zákazník">Commission client</span></span></figcaption></figure>
@@ -130,17 +152,17 @@
     </section>
 
     <section id="contact" class="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" data-cs="Hledáte někoho do týmu nebo na zakázku?">Hiring, or need something built?</h2>
-      <!-- Add another profile by copying one <li>. -->
-      <ul>
-        <li><a href="mailto:hello@marekpopovsky.com"><span data-cs="E-mail">Email</span><b>hello@marekpopovsky.com</b></a></li>
-        <li><a href="https://discord.com/users/760153843547242506"><span>Discord</span><b data-cs="Napsat zprávu">Send a message</b></a></li>
-        <li><a href="https://github.com/edaontop"><span>GitHub</span><b>edaontop</b></a></li>
-      </ul>
+      <h2 id="contact-title" data-cs="Napiš mi zprávu">Send me a message</h2>
+      <p data-cs="Práce, zakázka nebo jen otázka. Napiš na Discord nebo e-mail.">A job, a commission or just a question. Write to me on Discord or by email.</p>
+      <div class="actions">
+        <a class="primary" href="https://discord.com/users/760153843547242506" data-cs="Napsat na Discord">Message me on Discord</a>
+        <a href="mailto:hello@marekpopovsky.com">hello@marekpopovsky.com</a>
+        <a href="https://github.com/edaontop">GitHub</a>
+      </div>
+      <svg class="bot" viewBox="0 0 60 48" aria-hidden="true"><path d="M30 3v9" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/><circle cx="30" cy="3.500" r="2.500" fill="#ff7a45"/><rect x="4" y="10" width="52" height="44" rx="12" fill="#fff"/><g class="eyes" fill="#2f3ce6"><rect x="17" y="21" width="7" height="11" rx="3.500"/><rect x="36" y="21" width="7" height="11" rx="3.500"/></g></svg>
     </section>
   </main>
 
-  <script src="chat.js"></script>
   <script src="main.js"></script>
 </body>
 </html>

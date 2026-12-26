@@ -4,3 +4,6 @@
 github-profile/
 # Not licensed for publishing yet, see launcher/NOTICE.md
 launcher/
+
+.vercel
+.env*

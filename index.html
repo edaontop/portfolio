@@ -23,6 +23,7 @@
     <div class="nav-links">
       <a href="#portfolio">Portfolio</a>
       <a href="#projects" data-cs="Projekty">Projects</a>
+      <a href="#about" data-cs="O mně">About</a>
       <a href="#references" data-cs="Reference">References</a>
       <a href="#contact" data-cs="Kontakt">Contact</a>
       <span class="nav-marker" aria-hidden="true"></span>
@@ -35,89 +36,121 @@
 
   <header class="hero">
     <h1>
-      <span data-cs="Jsem Marek. Dělám">I'm Marek. I build custom</span>
-      <span class="live live-site" aria-hidden="true"><svg class="bot" viewBox="0 0 60 48"><rect x="2" y="4" width="56" height="50" rx="9" fill="#fff"/><path d="M2 15h56" stroke="#2f3ce6" stroke-width="2.500"/><g fill="#2f3ce6"><circle cx="10" cy="9.700" r="1.900"/><circle cx="16.500" cy="9.700" r="1.900"/></g><g class="eyes" fill="#2f3ce6"><rect x="19" y="22" width="7" height="12" rx="3.500"/><rect x="34" y="22" width="7" height="12" rx="3.500"/></g></svg></span>
+      <span data-cs="Jsem">I'm</span>
+      <span class="live live-cat" aria-hidden="true"><img src="images/eda.jpg" alt=""></span>
+      <span data-cs="Marek. Dělám">Marek. I build</span>
+      <span class="live live-site" aria-hidden="true"><svg class="bot" viewBox="0 0 60 48"><rect x="2" y="4" width="56" height="50" rx="9" fill="#fff"/><path d="M2 15h56" stroke="#0047ff" stroke-width="2.500"/><g fill="#0047ff"><circle cx="10" cy="9.700" r="1.900"/><circle cx="16.500" cy="9.700" r="1.900"/></g><g class="eyes" fill="#0047ff"><rect x="19" y="22" width="7" height="12" rx="3.500"/><rect x="34" y="22" width="7" height="12" rx="3.500"/></g></svg></span>
       <span data-cs="weby,">websites,</span>
-      <span class="live live-size" aria-hidden="true"><i><b></b><b></b><b></b></i></span>
+      <span class="live live-app" aria-hidden="true"><img src="images/mako-launcher.jpg" alt=""></span>
       <span data-cs="aplikace a">apps and</span>
       <span class="live live-chat" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span data-cs="boty na míru.">bots.</span>
+      <span data-cs="boty na míru a vedu">custom bots, and I lead</span>
+      <span class="live live-team" aria-hidden="true"><img src="images/people/jan1k.jpg" alt=""><img src="images/people/esme.jpg" alt=""><img src="images/people/chumb3x.jpg" alt=""><img src="images/people/blastingg.jpg" alt=""></span>
+      <span data-cs="týmy.">teams.</span>
     </h1>
     <div class="hero-foot">
-      <p data-cs="Kromě vývoje vedu i týmy a projekty. Jsem z Prahy a domluvíme se česky i anglicky.">I also manage teams and projects. I'm based in Prague and work in Czech and English.</p>
+      <p data-cs="Jsem z Prahy a domluvíme se česky i anglicky. Níž uvidíte, co jsem udělal a co o mně říkají lidé, se kterými jsem pracoval.">I'm based in Prague and work in Czech and English. Below is what I've made and what the people I worked with say about it.</p>
       <p class="links"><a href="#portfolio" data-cs="Podívat se na portfolio">See my portfolio</a> <a href="#contact" data-cs="Napsat mi">Get in touch</a></p>
     </div>
   </header>
 
   <main>
-    <section class="split" id="portfolio" aria-labelledby="portfolio-title">
-      <div>
-        <h2 id="portfolio-title">Portfolio</h2>
-        <p data-cs="Co jsem postavil sám.">Things I built myself.</p>
-      </div>
-      <!-- To add a finished piece of work, copy one <li> and put its logo in images/. -->
-      <ul class="items">
-        <li>
-          <span class="logo"><img src="favicon.svg" alt="" width="56" height="56"></span>
+    <section id="portfolio" aria-labelledby="portfolio-title">
+      <h2 id="portfolio-title" class="big">Portfolio</h2>
+
+      <article class="work">
+        <!-- When the bot video is ready, put it in as the first thing here:
+             <video src="images/sniffer-bot.mp4" controls muted playsinline preload="metadata"></video> -->
+        <div class="stage stage-bot">
+          <img src="images/sniffer-studio.png" alt="" width="112" height="112">
+          <blockquote data-cs="„S Edou jsem měl skvělou zkušenost, když pracoval na Discord botovi na míru pro Sniffer Studio. Zakázka proběhla hladce od začátku do konce.“">“I had great experience with Eda when he worked on a custom Discord bot for Sniffer Studio. Commission went smooth from start to finish.”</blockquote>
+          <p><b>Jan1k</b>, <span data-cs="Sniffer Studio (přeloženo z angličtiny)">Sniffer Studio</span></p>
+        </div>
+        <div class="about-work">
+          <h3 data-cs="Bot pro Sniffer Studio">Sniffer Studio bot</h3>
           <div>
-            <h3 data-cs="Tenhle web">This website</h3>
-            <p data-cs="Vlastní design a dva jazyky, bez šablony.">Its own design and two languages, no template.</p>
+            <p data-cs="Discord bot na míru pro české studio, které dělá pluginy a zakázky pro herní servery. Studio stojí na Discordu: chodí tam zákazníci s dotazy, podporou i novými zakázkami.">A custom Discord bot for a Czech studio that makes plugins and custom work for game servers. The studio runs on Discord: customers go there with questions, support and new orders.</p>
+            <p class="links"><a href="https://snifferstudio.net" data-cs="Web studia">Studio website</a></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="work">
+        <div class="stage stage-site" aria-hidden="true">
+          <div class="win win-wide"><i></i><i></i><i></i><svg class="bot" viewBox="0 0 60 34"><g class="eyes" fill="#0047ff"><rect x="14" y="8" width="8" height="15" rx="4"/><rect x="38" y="8" width="8" height="15" rx="4"/></g></svg></div>
+          <div class="win win-mid"><i></i><i></i><i></i><svg class="bot" viewBox="0 0 60 34"><g class="eyes" fill="#0047ff"><rect x="14" y="8" width="8" height="15" rx="4"/><rect x="38" y="8" width="8" height="15" rx="4"/></g></svg></div>
+          <div class="win win-phone"><i></i><i></i><i></i><svg class="bot" viewBox="0 0 60 34"><g class="eyes" fill="#0047ff"><rect x="12" y="8" width="8" height="15" rx="4"/><rect x="40" y="8" width="8" height="15" rx="4"/></g></svg></div>
+        </div>
+        <div class="about-work">
+          <h3 data-cs="Tenhle web">This website</h3>
+          <div>
+            <p data-cs="Navrhl jsem ho od nuly a napsal bez šablony a bez frameworku, takže se načte rychle. Celý je česky i anglicky a přizpůsobí se každému displeji.">Designed from scratch and written without a template or a framework, so it loads fast. All of it is in Czech and English and it adapts to any screen.</p>
             <p class="links"><a href="https://github.com/edaontop/marek-portfolio" data-cs="Zdrojový kód">Source code</a></p>
           </div>
-        </li>
-        <li>
-          <span class="logo"><img src="images/sniffer-studio.png" alt="" width="56" height="56"></span>
-          <div>
-            <h3 data-cs="Bot pro Sniffer Studio">Sniffer Studio bot</h3>
-            <p data-cs="Discord bot na míru, zakázka pro herní vývojářské studio.">A custom Discord bot, commissioned by a game development studio.</p>
-          </div>
-        </li>
-      </ul>
+        </div>
+      </article>
     </section>
 
-    <section class="split" id="projects" aria-labelledby="projects-title">
-      <div>
-        <h2 id="projects-title" data-cs="Projekty">Projects</h2>
-        <p data-cs="Kde pracuju v týmu.">Where I work as part of a team.</p>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="big" data-cs="Projekty, kde pracuju v týmu">Projects I work on in a team</h2>
+
+      <article class="work">
+        <div class="stage stage-mako" id="launcher" data-view="all"><img src="images/mako-launcher.jpg" alt="Mako launcher" width="1280" height="803" loading="lazy"></div>
+        <div class="about-work">
+          <h3>Mako Client</h3>
+          <div>
+            <p data-cs="Open-source aplikace pro hráče Minecraftu, zdarma. Pracoval jsem na launcheru, tedy na okně, ze kterého se hra spouští. Klikněte na část a obrázek se na ni přiblíží:">A free, open-source app for Minecraft players. I worked on the launcher, the window the game starts from. Choose a part and the picture zooms in on it:</p>
+            <div class="parts">
+              <button type="button" data-view="all" data-cs="Hlavní stránka">Main page</button>
+              <button type="button" data-view="version" data-cs="Výběr verze">Version picker</button>
+              <button type="button" data-view="servers" data-cs="Uložené servery s počtem hráčů">Saved servers with player counts</button>
+              <button type="button" data-view="settings" data-cs="Nastavení hry">Game settings</button>
+            </div>
+            <p class="links"><a href="https://makoclient.com" data-cs="Web projektu">Project website</a> <a href="https://github.com/makoclient/makoclient/commits?author=edaontop" data-cs="Moje commity">My commits</a></p>
+          </div>
+        </div>
+      </article>
+
+      <div class="pair">
+        <article class="work">
+          <div class="stage stage-fuzz"><img src="images/fuzz-labs-icon.jpg" alt="" width="512" height="512" loading="lazy"></div>
+          <h3>Fuzz Labs</h3>
+          <p data-cs="Studio, které má vlastní herní produkty a pro klienty dělá weby, Discord boty, servery i videa. Starám se o provoz.">A studio with its own gaming products that also makes websites, Discord bots, servers and videos for clients. I work in operations.</p>
+          <p class="links"><a href="https://fuzzlabs.in" data-cs="Web studia">Studio website</a></p>
+        </article>
+        <article class="work">
+          <div class="stage stage-dawn"><img src="images/dawn.png" alt="" width="180" height="180" loading="lazy"></div>
+          <h3>Dawn (Feather) Client</h3>
+          <p data-cs="Od listopadu 2025 do července 2026 jsem odpovídal na tickety podpory a moderoval komunitu.">From November 2025 to July 2026 I answered support tickets and moderated the community.</p>
+          <p class="links"><a href="https://dawn.gg" data-cs="Web projektu">Project website</a></p>
+        </article>
       </div>
-      <ul class="items">
-        <li>
-          <span class="logo"><img src="images/fuzz-labs.png" alt="" width="56" height="56"></span>
-          <div>
-            <h3>Fuzz Labs</h3>
-            <p data-cs="Studio s vlastními herními produkty, které staví i pro klienty. Starám se o provoz.">A studio that runs its own gaming products and builds for clients. I work in operations.</p>
-            <p class="links"><a href="https://fuzzlabs.in" data-cs="Web">Website</a></p>
-          </div>
-        </li>
-        <li>
-          <span class="logo mako"><img src="images/mako.svg" alt="" width="40" height="26"></span>
-          <div>
-            <h3>Mako Client</h3>
-            <p data-cs="Open-source desktopová aplikace pro hráče. Pracoval jsem na rozhraní jejího launcheru.">An open-source desktop app for players. I worked on the interface of its launcher.</p>
-            <p class="links"><a href="https://makoclient.com" data-cs="Web">Website</a> <a href="https://github.com/makoclient/makoclient/commits?author=edaontop" data-cs="Moje commity">My commits</a></p>
-          </div>
-        </li>
-        <li>
-          <span class="logo"><img src="images/dawn.png" alt="" width="56" height="56"></span>
-          <div>
-            <h3>Dawn (Feather) Client</h3>
-            <p data-cs="Zákaznická podpora a moderování komunity, od listopadu 2025 do července 2026.">Customer support and community moderation, November 2025 to July 2026.</p>
-            <p class="links"><a href="https://dawn.gg" data-cs="Web">Website</a></p>
-          </div>
-        </li>
-      </ul>
+    </section>
+
+    <section id="about" class="me" aria-labelledby="about-title">
+      <figure>
+        <img src="images/eda.jpg" alt="" width="359" height="359" loading="lazy">
+        <figcaption data-cs="Na internetu jsem Eda a poznáte mě podle téhle fotky.">Online I'm Eda, and this is the picture you'll know me by.</figcaption>
+      </figure>
+      <div>
+        <h2 id="about-title" class="big" data-cs="O mně">About me</h2>
+        <p data-cs="Týmy vedu od začátku roku 2022. Nabírám lidi, zaučuju je, plánuju práci a řeším, co je potřeba, aby všechno běželo.">I have led teams since early 2022. I hire people, train them, plan the work and sort out whatever is needed to keep things running.</p>
+        <p data-cs="V roce 2025 jsem k tomu přidal vývoj. Začal jsem Discord boty a dnes dělám i rozhraní aplikací a weby.">In 2025 I added development. I started with Discord bots and now make app interfaces and websites too.</p>
+        <p data-cs="Mimo práci jsem nejradši s rodinou, v posilovně nebo v přírodě.">Outside work I like being with my family, at the gym or out in nature.</p>
+      </div>
     </section>
 
     <section id="references" aria-labelledby="ref-title">
       <h2 id="ref-title" class="big" data-cs="Co o mně říkají">What people say</h2>
+      <div class="lead-quotes">
+        <figure><blockquote data-cs="„S Edou jako vývojářem mám opravdu dobrou zkušenost. Je spolehlivý, rychlý a dobře se s ním komunikuje.“">“I have had a really good experience working with Eda as a developer. He has been super reliable, quick, and easy to communicate with.”</blockquote><figcaption><img src="images/people/esme.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Esme</b><span data-cs="Zákazník, přeloženo z angličtiny">Commission client</span></span></figcaption></figure>
+        <figure><blockquote data-cs="„Eda je jeden z nejlepších manažerů, se kterými jsem kdy pracoval.“">“Eda is one of the best managers I have ever worked with.”</blockquote><figcaption><img src="images/people/ollie.jpg" alt="" width="48" height="48" loading="lazy"><span><b>Ollie</b><span data-cs="Vedení Owners Alliance, přeloženo z angličtiny">Owners Alliance management</span></span></figcaption></figure>
+      </div>
       <div class="quotes">
-        <figure><blockquote lang="en">“I had great experience with Eda when he worked on a custom Discord bot for Sniffer Studio. Commission went smooth from start to finish. Would order again any time”</blockquote><figcaption><img src="images/people/jan1k.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Jan1k</b><span data-cs="Zákazník">Commission client</span></span></figcaption></figure>
-        <figure><blockquote lang="en">“He has been super reliable, quick, and easy to communicate with. The work he has done is clean and well made overall.”</blockquote><figcaption><img src="images/people/esme.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Esme</b><span data-cs="Zákazník">Commission client</span></span></figcaption></figure>
-        <figure><blockquote lang="en">“Eda has been a dedicated Staff Member during his time at Dawn/Feather. Never caused any issues, was a great part of the team.”</blockquote><figcaption><img src="images/people/blastingg.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Blastingg</b><span data-cs="Tým Dawn (Feather) Client">Dawn (Feather) Client staff</span></span></figcaption></figure>
         <figure><blockquote lang="en">“Beyond staff management and administration, he also takes initiative in other areas, showing great flexibility and dedication...”</blockquote><figcaption><img src="images/people/spectrograms.jpg" alt="" width="40" height="40" loading="lazy"><span><b>SpectroGrams</b><span data-cs="Tým Fuzz Labs">Fuzz Labs team member</span></span></figcaption></figure>
-        <figure><blockquote lang="en">“Eda is one of the best managers I have ever worked with and I fully look up to him as my mentee in the reports department.”</blockquote><figcaption><img src="images/people/ollie.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Ollie</b><span data-cs="Vedení Owners Alliance">Owners Alliance management</span></span></figcaption></figure>
         <figure><blockquote lang="en">“Eda is extremely dedicated to his job and always works hard.”</blockquote><figcaption><img src="images/people/chumb3x.jpg" alt="" width="40" height="40" loading="lazy"><span><b>chumb3x</b><span data-cs="Majitel BoxPvP">Owner of BoxPvP</span></span></figcaption></figure>
         <figure><blockquote lang="en">“Extremely professional, hard-working, and a great person overall.”</blockquote><figcaption><img src="images/people/d1k8.jpg" alt="" width="40" height="40" loading="lazy"><span><b>d1k8</b><span data-cs="Vedení týmu BoxPvP">BoxPvP staff management</span></span></figcaption></figure>
+        <figure><blockquote lang="en">“Eda has been a dedicated Staff Member during his time at Dawn/Feather. Never caused any issues, was a great part of the team.”</blockquote><figcaption><img src="images/people/blastingg.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Blastingg</b><span data-cs="Tým Dawn (Feather) Client">Dawn (Feather) Client staff</span></span></figcaption></figure>
         <figure><blockquote lang="en">“He works his hardest no matter the size of the server and takes care of problems quickly without any drama.”</blockquote><figcaption><img src="images/people/vxmori.jpg" alt="" width="40" height="40" loading="lazy"><span><b>vxmori</b><span data-cs="Vedení Owners United">Owners United management</span></span></figcaption></figure>
         <figure><blockquote lang="en">“Eda is extremely professional at all times whilst still being a nice guy you can work with, his work as RM is outstanding and I would definitely recommend him.”</blockquote><figcaption><img src="images/people/scrainyr.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Scrainyr</b><span data-cs="Tým Owners Alliance">Owners Alliance staff</span></span></figcaption></figure>
       </div>
@@ -132,10 +165,11 @@
         <a href="mailto:hello@marekpopovsky.com">hello@marekpopovsky.com</a>
         <a href="https://github.com/edaontop">GitHub</a>
       </div>
-      <svg class="bot" viewBox="0 0 60 48" aria-hidden="true"><rect x="2" y="4" width="56" height="50" rx="7" fill="#fff"/><path d="M2 13.500h56" stroke="#2f3ce6" stroke-width="1.200"/><g><circle cx="8" cy="8.900" r="1.500" fill="#ff7a45"/><circle cx="13" cy="8.900" r="1.500" fill="#ffc24b"/><circle cx="18" cy="8.900" r="1.500" fill="#2f3ce6"/></g><g class="eyes" fill="#2f3ce6"><rect x="20" y="21" width="6" height="11" rx="3"/><rect x="34" y="21" width="6" height="11" rx="3"/></g></svg>
+      <svg class="bot" viewBox="0 0 60 48" aria-hidden="true"><rect x="2" y="4" width="56" height="50" rx="7" fill="#fff"/><path d="M2 13.500h56" stroke="#0047ff" stroke-width="1.200"/><g><circle cx="8" cy="8.900" r="1.500" fill="#ff7a45"/><circle cx="13" cy="8.900" r="1.500" fill="#ffc24b"/><circle cx="18" cy="8.900" r="1.500" fill="#0047ff"/></g><g class="eyes" fill="#0047ff"><rect x="20" y="21" width="6" height="11" rx="3"/><rect x="34" y="21" width="6" height="11" rx="3"/></g></svg>
     </section>
   </main>
 
   <script src="main.js"></script>
 </body>
 </html>
+

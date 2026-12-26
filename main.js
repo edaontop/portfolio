@@ -70,4 +70,16 @@ const language = (() => {
   new IntersectionObserver(([entry]) => big.classList.toggle("up", entry.isIntersecting), { threshold: 0.6 }).observe(document.querySelector(".contact .actions"));
 })();
 
+// Mako: choose a part of the launcher and the picture zooms in on it.
+(() => {
+  const stage = document.getElementById("launcher");
+  const buttons = [...document.querySelectorAll(".parts button")];
+  const show = (view) => {
+    stage.dataset.view = view;
+    buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
+  };
+  buttons.forEach((b) => b.addEventListener("click", () => show(b.dataset.view)));
+  show("all");
+})();
+
 language.start();

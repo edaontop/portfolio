@@ -16,12 +16,12 @@
 </head>
 <body id="top">
   <!-- Czech text lives in data-cs next to the English text. main.js switches between them. -->
-  <a class="skip" href="#services" data-cs="Přejít na služby">Skip to services</a>
+  <a class="skip" href="#steps" data-cs="Přejít na obsah">Skip to content</a>
 
   <nav class="nav" aria-label="Main">
     <a class="nav-name" href="#top">Marek</a>
     <div class="nav-links">
-      <a href="#services" data-cs="Služby">Services</a>
+      <a href="#steps" data-cs="Postup">Process</a>
       <a href="#portfolio">Portfolio</a>
       <a href="#projects" data-cs="Projekty">Projects</a>
       <a href="#references" data-cs="Reference">References</a>
@@ -46,7 +46,7 @@
     </h1>
     <div class="hero-foot">
       <p data-cs="Dělám weby na míru, česky i anglicky. Jsem z Prahy a pracuju s klienty odkudkoli.">Custom websites in Czech and English. I'm based in Prague and work with clients anywhere.</p>
-      <p class="links"><a href="#try" data-cs="Zkusit si web pro svou firmu">Try a site for your business</a> <a href="#contact" data-cs="Napsat mi">Get in touch</a></p>
+      <p class="links"><a href="#portfolio" data-cs="Podívat se na portfolio">See my portfolio</a> <a href="#contact" data-cs="Napsat mi">Get in touch</a></p>
     </div>
   </header>
 
@@ -57,47 +57,7 @@
   </svg>
 
   <main>
-    <section id="try" class="try" aria-labelledby="try-title">
-      <div class="try-head">
-        <h2 id="try-title" class="big" data-cs="Jak by vypadal ten váš?">What would yours look like?</h2>
-        <div class="try-controls">
-          <label for="firm" data-cs="Název vaší firmy">Your business name</label>
-          <input id="firm" type="text" maxlength="22" autocomplete="off" spellcheck="false">
-          <div class="kinds" role="group" aria-labelledby="try-title">
-            <button type="button" data-kind="cafe" data-cs="Kavárna">Café</button>
-            <button type="button" data-kind="salon" data-cs="Kadeřnictví">Hair salon</button>
-            <button type="button" data-kind="craft" data-cs="Truhlářství">Joinery</button>
-          </div>
-        </div>
-      </div>
-      <!-- Sample site. The texts are in main.js, each look is in style.css under .site[data-kind]. -->
-      <div class="window" aria-hidden="true">
-        <div class="bar"><i></i><i></i><i></i><span id="site-url"></span></div>
-        <div class="site" id="site" data-kind="cafe">
-          <div class="site-top"><b data-part="name"></b><span data-part="menu"></span></div>
-          <div class="site-main"><p class="site-title" data-part="title"></p><p class="site-text" data-part="text"></p><span class="site-button" data-part="button"></span></div>
-          <div class="site-art">
-            <svg class="art-cafe" viewBox="0 0 300 260"><circle cx="150" cy="130" r="122" fill="#e9b44c"/><ellipse cx="146" cy="212" rx="104" ry="17" fill="#17382c"/><path d="M72 104h148v38a62 62 0 0 1-62 62h-24a62 62 0 0 1-62-62z" fill="#fff6e4"/><path d="M220 118h12a22 22 0 0 1 0 46h-17" fill="none" stroke="#fff6e4" stroke-width="13"/><ellipse cx="146" cy="104" rx="74" ry="14" fill="#6b3f22"/><g class="steam" fill="none" stroke="#fff6e4" stroke-width="8" stroke-linecap="round"><path d="M122 78c-12-14 12-22 0-38"/><path d="M168 78c-12-14 12-22 0-38"/></g></svg>
-            <svg class="art-salon" viewBox="0 0 300 260"><path d="M52 260V128a98 98 0 0 1 196 0v132z" fill="#c2274b"/><path d="M96 260v-58c-14-14-20-32-20-54 0-46 32-78 74-78s74 32 74 78c0 38-6 70 6 112h-46v-40z" fill="#4a1126"/><path d="M112 140c0-6 28-8 48-30 6 14 18 22 28 26v20c0 28-16 48-38 48s-38-20-38-48z" fill="#f6b99a"/><path d="M132 200h36v60h-36z" fill="#eea583"/><path d="M137 178q13 10 26 0" stroke="#c2274b" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M126 150q6 5 12 0M162 150q6 5 12 0" stroke="#4a1126" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
-            <svg class="art-craft" viewBox="0 0 300 260"><g fill="none" stroke="#1d1d1b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M92 20 104 244M208 20 196 244M100 150 78 244M200 150 222 244"/></g><path d="M88 26h124l-3 42H91z" fill="#d6602b"/><path d="M80 136h140l10 22H70z" fill="#d6602b"/></svg>
-          </div>
-          <div class="site-row"><span data-part="a"></span><span data-part="b"></span><span data-part="c"></span></div>
-        </div>
-      </div>
-      <p class="note" data-cs="Tohle je jen rychlá ukázka. Váš web navrhnu od nuly podle vás.">This is only a quick sample. I design yours from scratch around you.</p>
-    </section>
-
-    <section id="services" aria-labelledby="services-title">
-      <h2 id="services-title" class="big" data-cs="S čím vám pomůžu">What I can do for you</h2>
-      <dl class="services">
-        <div><dt data-cs="Weby pro firmy">Business websites</dt><dd data-cs="Od jedné stránky po větší prezentaci. Vlastní design místo šablony, funguje na mobilu i na počítači.">From a single page to a larger site. Your own design instead of a template, made for phones and computers.</dd></div>
-        <div><dt data-cs="Předělání starého webu">Redesigns</dt><dd data-cs="Máte web, který už neodpovídá tomu, co děláte? Dám mu nový vzhled a srozumitelné texty.">Is your site out of step with what you do now? I give it a new look and clearer text.</dd></div>
-        <div><dt data-cs="Česky i anglicky">Czech and English</dt><dd data-cs="Jeden web ve dvou jazycích, s přepínačem jako tady nahoře.">One site in two languages, with a switch like the one at the top of this page.</dd></div>
-        <div><dt data-cs="Aplikace a automatizace">Apps and automation</dt><dd data-cs="Rozhraní webových aplikací a boti, kteří převezmou opakovanou práci.">Interfaces for web apps, and bots that take over repetitive work.</dd></div>
-      </dl>
-    </section>
-
-    <section class="split" aria-labelledby="steps-title">
+    <section class="split" id="steps" aria-labelledby="steps-title">
       <div>
         <h2 id="steps-title" data-cs="Jak to probíhá">How it works</h2>
         <p data-cs="Celou dobu řešíte všechno přímo se mnou.">You deal directly with me the whole way.</p>
@@ -121,7 +81,7 @@
           <span class="logo"><img src="favicon.svg" alt="" width="56" height="56"></span>
           <div>
             <h3 data-cs="Tenhle web">This website</h3>
-            <p data-cs="Vlastní design, dva jazyky a ukázka, která se mění podle vaší firmy.">Its own design, two languages and a sample that changes with your business.</p>
+            <p data-cs="Vlastní design a dva jazyky, bez šablony.">Its own design and two languages, no template.</p>
             <p class="links"><a href="https://github.com/edaontop/marek-portfolio" data-cs="Zdrojový kód">Source code</a></p>
           </div>
         </li>

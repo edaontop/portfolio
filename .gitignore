@@ -1,0 +1,6 @@
+# Local preview tooling
+.claude/
+# Goes to its own repo, edaontop/edaontop
+github-profile/
+# Not licensed for publishing yet, see launcher/NOTICE.md
+launcher/

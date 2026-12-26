@@ -54,7 +54,7 @@ const language = (() => {
   update();
 })();
 
-// The little window's eyes follow the pointer, and my picture in the contact panel comes up when you get there.
+// The bot's eyes follow the pointer, and my picture in the contact panel comes up when you get there.
 (() => {
   const bots = [...document.querySelectorAll(".bot")];
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -63,7 +63,7 @@ const language = (() => {
       const box = bot.getBoundingClientRect();
       const x = e.clientX - box.left - box.width / 2, y = e.clientY - box.top - box.height / 2;
       const far = Math.hypot(x, y) || 1, reach = Math.min(1, far / 160);
-      bot.querySelector(".eyes").style.transform = `translate(${x / far * 6 * reach}px, ${y / far * 5 * reach}px)`;
+      bot.querySelector(".eyes").style.transform = `translate(${x / far * 5 * reach}px, ${y / far * 3.5 * reach}px)`;
     }
   }, { passive: true });
   const me = document.querySelector(".contact .me");

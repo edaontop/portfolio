@@ -29,19 +29,20 @@ h1 { max-width: 17em; text-wrap: balance; font-size: clamp(2.5rem, 7.1vw, 7rem);
 .live-me { width: 1.15em; background: #ffc24b; }
 .live-me img { position: absolute; top: .03em; left: 50%; width: .9em; height: auto; transform: translateX(-50%); }
 .live-site { background: var(--blue); }
-.live-size { background: var(--tint); animation-delay: .18s; }
-.live-chat { background: #ff7a45; animation-delay: .36s; }
+.live-app { background: #cfd4fb; animation-delay: .18s; }
+.live-bot { background: #ff7a45; animation-delay: .36s; }
 @keyframes open { from { width: 0; margin-inline: 0; } }
-.live .bot { position: absolute; left: 50%; bottom: -.1em; height: .74em; transform: translateX(-50%); }
-.live-chat::before { content: ""; position: absolute; top: .13em; left: 50%; width: .98em; height: .48em; margin-left: -.49em; border-radius: .2em .2em .2em .05em; background: #fff; }
-.live-chat i { position: absolute; top: .31em; left: 50%; width: .12em; height: .12em; margin-left: -.06em; border-radius: 50%; background: #ff7a45; animation: typing 1.500s ease-in-out infinite; }
-.live-chat i:nth-child(1) { margin-left: -.28em; animation-delay: -.3s; }
-.live-chat i:nth-child(3) { margin-left: .16em; animation-delay: .3s; }
-@keyframes typing { 0%, 55%, 100% { transform: none; } 28% { transform: translateY(-.1em); } }
-.live-size i { position: absolute; top: .13em; bottom: .13em; left: 50%; width: 1.25em; transform: translateX(-50%); display: flex; flex-wrap: wrap; align-content: start; gap: .05em; padding: .07em; border-radius: .09em; background: #fff; overflow: hidden; animation: resize 6s cubic-bezier(.6, 0, .2, 1) infinite; }
-.live-size b { height: .11em; flex: 1 0 .28em; border-radius: .03em; background: #b9bff7; }
-.live-size b:first-child { height: .19em; flex-basis: 100%; background: var(--blue); }
-@keyframes resize { 0%, 35% { width: 1.25em; } 50%, 85% { width: .4em; } 100% { width: 1.25em; } }
+.live svg { position: absolute; top: 0; left: 50%; height: 100%; aspect-ratio: 175 / 80; transform: translateX(-50%); }
+.pointer { transform: translate(72px, 62px); animation: point 5s ease-in-out infinite; }
+.press { transform-box: fill-box; transform-origin: center; animation: press 5s ease-in-out infinite; }
+.badge { transform-box: fill-box; transform-origin: center; animation: badge 5s cubic-bezier(.3, 1.5, .5, 1) infinite; }
+.dots circle { animation: typing 1.500s ease-in-out infinite; }
+.dots circle:nth-child(1) { animation-delay: -.3s; }
+.dots circle:nth-child(3) { animation-delay: .3s; }
+@keyframes point { 0%, 12%, 100% { transform: translate(114px, 40px); } 38%, 75% { transform: translate(72px, 62px); } }
+@keyframes press { 0%, 40%, 50%, 100% { transform: none; } 45% { transform: scale(.88); } }
+@keyframes badge { 0%, 20%, 100% { transform: scale(0); } 28%, 92% { transform: none; } }
+@keyframes typing { 0%, 55%, 100% { transform: none; } 28% { transform: translateY(-6px); } }
 .eyes { transition: transform .12s ease-out; }
 .eyes rect { transform-box: fill-box; transform-origin: center; animation: blink 4.6s infinite; }
 @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.12); } }

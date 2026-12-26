@@ -5,104 +5,117 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marek (Eda), developer and manager from Prague</title>
   <meta name="description" content="Marek, known online as Eda. I build Discord bots and app interfaces, and I manage teams. Based in Prague.">
-  <meta name="theme-color" content="#2230d8">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <a class="skip" href="#work">Skip to projects</a>
+<body id="top">
+  <a class="skip" href="#projects">Skip to projects</a>
 
-  <header class="hero" id="top">
-    <canvas id="name" aria-hidden="true"></canvas>
-    <nav class="nav" aria-label="Main">
-      <a href="#work">Projects</a>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-name" href="#top">Marek</a>
+    <div class="nav-links">
+      <span class="nav-marker" aria-hidden="true"></span>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="hero-text">
-      <h1>I'm Marek, known online as Eda. I'm a developer and manager from Prague.</h1>
-      <button type="button" id="motion" hidden>Pause animation</button>
+      <a href="#references">References</a>
     </div>
+    <a class="nav-contact" href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <canvas id="blocks" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h1>I build bots and interfaces, and lead the teams around them.</h1>
+      <p>I'm Marek, known online as Eda. Developer and manager from Prague.</p>
+    </div>
+    <button type="button" id="motion" hidden>Pause animation</button>
   </header>
 
-  <main>
-    <section class="row" id="work" aria-labelledby="work-title">
-      <h2 id="work-title">What I work on</h2>
+  <main class="wrap">
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <!-- To add a project, copy one <li> and put its logo in images/. The grid adjusts by itself. -->
       <ul class="projects">
         <li>
           <a href="https://makoclient.com">
-            <span class="logo mako"><img src="images/mako.svg" alt="" width="44" height="29"></span>
-            <span><strong>Mako Client</strong><span>A free, open-source Minecraft client written in Rust. I work on its launcher.</span></span>
+            <span class="logo mako"><img src="images/mako.svg" alt="" width="40" height="26"></span>
+            <h3>Mako Client</h3>
+            <p>A free, open-source Minecraft client written in Rust. I work on its launcher.</p>
           </a>
         </li>
         <li>
           <a href="https://fuzzlabs.in">
-            <span class="logo"><img src="images/fuzz-labs.png" alt="" width="64" height="64"></span>
-            <span><strong>Fuzz Labs</strong><span>A studio that runs its own Minecraft products and builds for clients. I work in operations.</span></span>
+            <span class="logo"><img src="images/fuzz-labs.png" alt="" width="56" height="56"></span>
+            <h3>Fuzz Labs</h3>
+            <p>A studio that runs its own Minecraft products and builds for clients. I work in operations.</p>
           </a>
         </li>
-        <li>
+        <li class="inactive">
           <a href="https://snifferstudio.net">
-            <span class="logo"><img src="images/sniffer-studio.png" alt="" width="64" height="64"></span>
-            <span><strong>Sniffer Studio</strong><span>Moderation and security plugins for Minecraft servers. I built its Discord bot and coordinate the staff.</span></span>
+            <span class="logo"><img src="images/sniffer-studio.png" alt="" width="56" height="56"></span>
+            <h3>Sniffer Studio <span class="status">Inactive</span></h3>
+            <p>Moderation plugins for Minecraft servers. I built its Discord bot and coordinated the staff.</p>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sub">Experience</h2>
+      <ul class="projects single">
+        <li>
+          <a href="https://dawn.gg">
+            <span class="logo"><img src="images/dawn.png" alt="" width="56" height="56"></span>
+            <h3>Dawn (Feather) Client</h3>
+            <p>A Minecraft client and launcher. I was a moderator and handled support tickets from November 2025 to July 2026.</p>
           </a>
         </li>
       </ul>
     </section>
 
-    <section class="row" id="skills" aria-labelledby="skills-title">
+    <section id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">What I can do</h2>
       <div class="skills">
         <div>
           <h3>Development</h3>
-          <ul>
-            <li>Discord bots, built to order and maintained</li>
-            <li>App and web interfaces in HTML, CSS and JavaScript</li>
-            <li>Features in Rust desktop apps</li>
-            <li>Working in a shared codebase with Git</li>
-          </ul>
+          <p>Custom Discord bots, app and web interfaces in HTML, CSS and JavaScript, and features in Rust desktop apps. I'm used to working in a shared codebase with Git.</p>
         </div>
         <div>
           <h3>Management</h3>
-          <ul>
-            <li>Hiring, onboarding and mentoring staff</li>
-            <li>Planning projects and keeping them on time</li>
-            <li>Coordinating internal teams and freelancers</li>
-            <li>Customer support and moderation</li>
-          </ul>
+          <p>Hiring and onboarding, mentoring, project planning and customer support. I have been running teams and communities since 2022.</p>
         </div>
       </div>
     </section>
 
-    <section class="row" id="experience" aria-labelledby="exp-title">
-      <h2 id="exp-title">Experience</h2>
-      <dl class="jobs">
-        <div><dt>Sniffer Studio</dt><dd>Management</dd><dd>April 2026 to now</dd></div>
-        <div><dt>BoxPvP</dt><dd>Management and human resources</dd><dd>January 2026 to now</dd></div>
-        <div><dt>Owners Alliance</dt><dd>Staff management and mentoring</dd><dd>January 2026 to now</dd></div>
-        <div><dt>Feather (Dawn) Client</dt><dd>Support and moderation</dd><dd>November 2025 to July 2026</dd></div>
-      </dl>
+    <section id="references" aria-labelledby="ref-title">
+      <h2 id="ref-title">What people say</h2>
+      <div class="quotes">
+        <figure><blockquote>“Eda has been a dedicated Staff Member during his time at Dawn/Feather. Never caused any issues, was a great part of the team.”</blockquote><figcaption><img src="images/people/blastingg.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Blastingg</b>Dawn (Feather) Client staff</span></figcaption></figure>
+        <figure><blockquote>“I had great experience with Eda when he worked on a custom Discord bot for Sniffer Studio. Commission went smooth from start to finish. Would order again any time”</blockquote><figcaption><img src="images/people/jan1k.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Jan1k</b>Commission client</span></figcaption></figure>
+        <figure><blockquote>“He has been super reliable, quick, and easy to communicate with. The work he has done is clean and well made overall.”</blockquote><figcaption><img src="images/people/esme.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Esme</b>Commission client</span></figcaption></figure>
+        <figure><blockquote>“Beyond staff management and administration, he also takes initiative in other areas, showing great flexibility and dedication...”</blockquote><figcaption><img src="images/people/spectrograms.jpg" alt="" width="40" height="40" loading="lazy"><span><b>SpectroGrams</b>Fuzz Labs team member</span></figcaption></figure>
+        <figure><blockquote>“Eda is one of the best managers I have ever worked with and I fully look up to him as my mentee in the reports department.”</blockquote><figcaption><img src="images/people/ollie.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Ollie</b>Owners Alliance management</span></figcaption></figure>
+        <figure><blockquote>“Eda is extremely dedicated to his job and always works hard.”</blockquote><figcaption><img src="images/people/chumb3x.jpg" alt="" width="40" height="40" loading="lazy"><span><b>chumb3x</b>Owner of BoxPvP</span></figcaption></figure>
+        <figure><blockquote>“Extremely professional, hard-working, and a great person overall.”</blockquote><figcaption><img src="images/people/d1k8.jpg" alt="" width="40" height="40" loading="lazy"><span><b>d1k8</b>BoxPvP staff management</span></figcaption></figure>
+        <figure><blockquote>“He works his hardest no matter the size of the server and takes care of problems quickly without any drama.”</blockquote><figcaption><img src="images/people/vxmori.jpg" alt="" width="40" height="40" loading="lazy"><span><b>vxmori</b>Owners United management</span></figcaption></figure>
+        <figure><blockquote>“Eda is extremely professional at all times whilst still being a nice guy you can work with, his work as RM is outstanding and I would definitely recommend him.”</blockquote><figcaption><img src="images/people/scrainyr.jpg" alt="" width="40" height="40" loading="lazy"><span><b>Scrainyr</b>Owners Alliance staff</span></figcaption></figure>
+      </div>
     </section>
 
-    <section class="row" aria-labelledby="ref-title">
-      <h2 id="ref-title">Reference</h2>
-      <blockquote>
-        <p>“He has been super reliable, quick, and easy to communicate with. The work he has done is clean and well made overall.”</p>
-        <footer>Esme, commission client</footer>
-      </blockquote>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Hiring, or need something built?</h2>
+      <p>Tell me what you need and when you need it.</p>
+      <div class="actions">
+        <a class="primary" href="https://discord.com/users/760153843547242506">Message me on Discord</a>
+        <a href="mailto:contact@snifferstudio.net">Send an email</a>
+        <a href="https://github.com/edaontop">See my GitHub</a>
+      </div>
     </section>
   </main>
 
-  <footer class="contact" id="contact">
-    <h2>Hiring, or need something built?</h2>
-    <a class="mail" href="mailto:contact@snifferstudio.net">contact@snifferstudio.net</a>
-    <p><a href="https://discord.com/users/760153843547242506">Discord</a> <a href="https://github.com/edaontop">GitHub</a></p>
-  </footer>
-
+  <script src="blocks.js"></script>
   <script src="main.js"></script>
 </body>
 </html>

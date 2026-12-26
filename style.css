@@ -65,7 +65,9 @@ h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.25; }
 .items .links { margin-top: .5rem; }
 .logo { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 14px; overflow: hidden; }
 .logo.mako { background: #0a1122; }
+.logo-me { place-items: start center; background: #ffc24b; }
 .logo img { display: block; }
+.logo-me img { width: 3.6rem; height: auto; margin-top: .2rem; }
 
 #references { padding-top: clamp(4.5rem, 9vw, 8rem); }
 

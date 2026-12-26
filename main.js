@@ -1,9 +1,8 @@
-// Language: English is in the page, Czech is in data-cs. The choice is remembered.
 const language = (() => {
   const nodes = [...document.querySelectorAll('[data-cs]')];
   nodes.forEach((n) => { n.dataset.en = n.textContent; });
   const buttons = [...document.querySelectorAll('.lang button')];
-  const store = { get() { try { return localStorage.getItem('lang'); } catch { return null; } }, set(v) { try { localStorage.setItem('lang', v); } catch { /* private mode */ } } };
+  const store = { get() { try { return localStorage.getItem('lang'); } catch { return null; } }, set(v) { try { localStorage.setItem('lang', v); } catch {} } };
 
   function show(lang) {
     document.documentElement.lang = lang;
@@ -18,7 +17,6 @@ const language = (() => {
   return { start: () => show(first || (/^(cs|sk)/i.test(navigator.language) ? 'cs' : 'en')) };
 })();
 
-// Navbar: the marker slides to the section you are in, or to the link you point at.
 (() => {
   const box = document.querySelector('.nav-links');
   const marker = document.querySelector('.nav-marker');
@@ -54,7 +52,6 @@ const language = (() => {
   update();
 })();
 
-// The bot's eyes follow the pointer, and my picture in the contact panel comes up when you get there.
 (() => {
   const bots = [...document.querySelectorAll(".bot")];
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;

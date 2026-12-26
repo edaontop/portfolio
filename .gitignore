@@ -1,6 +1,4 @@
-# Local preview tooling
 .claude/
-# Goes to its own repo, edaontop/edaontop
 github-profile/
 .vercel
 .env*

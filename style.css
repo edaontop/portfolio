@@ -26,6 +26,8 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px;
 .hero { display: flex; flex-direction: column; justify-content: space-between; gap: 3rem; min-height: calc(100vh - 4.3rem); min-height: calc(100svh - 4.3rem); padding: clamp(2.5rem, 9vh, 6rem) var(--side) clamp(1.75rem, 5vh, 3rem); }
 h1 { max-width: 17em; text-wrap: balance; font-size: clamp(2.5rem, 7.1vw, 7rem); line-height: 1.1; font-weight: 700; letter-spacing: -.04em; }
 .live { position: relative; display: inline-block; width: 1.75em; height: .8em; margin-inline: .04em; border-radius: .4em; vertical-align: -.07em; overflow: hidden; animation: open .9s cubic-bezier(.2, .9, .25, 1) backwards; }
+.live-me { width: 1.15em; background: #ffc24b; }
+.live-me img { position: absolute; top: .03em; left: 50%; width: .9em; height: auto; transform: translateX(-50%); }
 .live-site { background: var(--blue); }
 .live-size { background: var(--tint); animation-delay: .18s; }
 .live-chat { background: #ff7a45; animation-delay: .36s; }
@@ -74,7 +76,7 @@ h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.25; }
 .quotes b { display: block; color: var(--ink); font-weight: 600; }
 .quotes img { border-radius: 50%; }
 
-/* Contact: blue panel with the bot looking over its edge */
+/* Contact: blue panel with me looking over its edge */
 .contact { position: relative; margin: clamp(2rem, 5vw, 4rem) clamp(.75rem, 2vw, 1.5rem) clamp(.75rem, 2vw, 1.5rem); padding: clamp(3rem, 7vw, 6rem) 1.25rem 0; border-radius: clamp(24px, 3vw, 40px); background: var(--blue); color: #fff; text-align: center; overflow: hidden; }
 .contact h2 { font-size: clamp(2.4rem, 7vw, 6rem); line-height: 1; letter-spacing: -.045em; }
 .contact > p { max-width: 40ch; margin: 1.1rem auto 0; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); text-wrap: balance; }
@@ -83,8 +85,8 @@ h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.25; }
 .actions .primary { padding: .8rem 1.35rem; border-radius: 14px; background: #fff; color: var(--blue); font-weight: 700; text-decoration: none; }
 .actions a:hover { text-decoration-thickness: 2px; }
 .actions .primary:hover { background: var(--tint); }
-.contact .bot { display: block; width: clamp(11rem, 22vw, 18rem); margin: clamp(2.5rem, 5vw, 4rem) auto 0; transform: translateY(100%); transition: transform .9s cubic-bezier(.2, 1.25, .35, 1); }
-.contact .bot.up { transform: translateY(12%); }
+.contact .me { display: block; width: clamp(12rem, 23vw, 19rem); height: auto; margin: clamp(2.5rem, 5vw, 4rem) auto 0; transform: translateY(100%); transition: transform .9s cubic-bezier(.2, 1.25, .35, 1); }
+.contact .me.up { transform: translateY(6%); }
 
 @media (max-width: 800px) {
   .nav { grid-template-columns: 1fr auto; row-gap: .35rem; padding-block: .8rem .5rem; }

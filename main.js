@@ -54,7 +54,7 @@ const language = (() => {
   update();
 })();
 
-// The little windows: their eyes follow the pointer, and the one in the contact panel comes up when you get there.
+// The little window's eyes follow the pointer, and my picture in the contact panel comes up when you get there.
 (() => {
   const bots = [...document.querySelectorAll(".bot")];
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -66,8 +66,8 @@ const language = (() => {
       bot.querySelector(".eyes").style.transform = `translate(${x / far * 6 * reach}px, ${y / far * 5 * reach}px)`;
     }
   }, { passive: true });
-  const big = document.querySelector(".contact .bot");
-  new IntersectionObserver(([entry]) => big.classList.toggle("up", entry.isIntersecting), { threshold: 0.6 }).observe(document.querySelector(".contact .actions"));
+  const me = document.querySelector(".contact .me");
+  new IntersectionObserver(([entry]) => me.classList.toggle("up", entry.isIntersecting), { threshold: 0.6 }).observe(document.querySelector(".contact .actions"));
 })();
 
 language.start();

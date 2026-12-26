@@ -1,3 +1,5 @@
-# Eda's portfolio
+# Portfolio
 
-A static site in plain HTML, CSS and JavaScript. There is no build step: open `index.html` or serve the folder.
+Marek's (Eda's) personal site in plain HTML, CSS and JavaScript, with no build step.
+
+The hero animation is drawn on a canvas in `main.js`.

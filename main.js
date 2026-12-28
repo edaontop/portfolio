@@ -13,6 +13,7 @@ const language = (() => {
   buttons.forEach((b) => b.addEventListener('click', () => { store.set(b.dataset.lang); show(b.dataset.lang); }));
 
   const asked = new URLSearchParams(location.search).get('lang');
+  if (asked === 'cs' || asked === 'en') store.set(asked);
   const first = [asked, store.get()].find((l) => l === 'cs' || l === 'en');
   return { start: () => show(first || (/^(cs|sk)/i.test(navigator.language) ? 'cs' : 'en')) };
 })();
@@ -22,6 +23,7 @@ const language = (() => {
   const marker = document.querySelector('.nav-marker');
   const links = [...box.querySelectorAll('a')];
   const sections = links.map((a) => document.querySelector(a.hash));
+  const home = links.find((a) => 'here' in a.dataset) || null;
   let current = null;
 
   function place(link) {
@@ -34,8 +36,8 @@ const language = (() => {
 
   function update() {
     const line = innerHeight * 0.3;
-    let found = null;
-    if (scrollY > 40) sections.forEach((s, i) => { if (s.getBoundingClientRect().top < line) found = links[i]; });
+    let found = home;
+    if (scrollY > 40) sections.forEach((s, i) => { if (s && s.getBoundingClientRect().top < line) found = links[i]; });
     if (innerHeight + scrollY > document.documentElement.scrollHeight - 80) found = links.at(-1);
     if (found === current) return;
     if (current) current.removeAttribute('aria-current');
@@ -49,6 +51,7 @@ const language = (() => {
   addEventListener('scroll', update, { passive: true });
   addEventListener('resize', () => { update(); place(current); });
   addEventListener('languagechange-page', () => { update(); place(current); });
+  document.fonts.ready.then(() => place(current));
   update();
 })();
 
